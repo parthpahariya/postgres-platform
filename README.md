@@ -5,9 +5,9 @@ the workspace apps: **rental-review** and **wardrobe-manager**. It runs as the D
 container `shared-postgres` on the network `shared-postgres`, locally and on the Google Cloud
 VM.
 
-**Requirements:** Docker with Compose, and **Python 3.13** for the `bin/` scripts (standard
-library only). The VM's Debian 13 `python3` is 3.13; on a Mac, run
-`brew install python@3.13`.
+**Requirements:** Docker with Compose and **Python 3.10 or newer** for the `bin/` scripts
+(standard library only). Run `python3 --version` to check which version the scripts use.
+On a Mac, you can install Python with `brew install python`.
 
 Apps don't start it themselves. Their `make up` and deploy scripts expect this repo next to
 them (`../postgres-platform`, or `~/postgres-platform` on the VM), clone it if it's missing, and

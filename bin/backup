@@ -1,4 +1,4 @@
-#!/usr/bin/env python3.13
+#!/usr/bin/env python3
 """Dump every app database to ~/postgres-backups/<db>/<time>.dump and prune old dumps.
 
     bin/backup [--target DIR] [--keep-days 14]

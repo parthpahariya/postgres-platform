@@ -1,4 +1,4 @@
-#!/usr/bin/env python3.13
+#!/usr/bin/env python3
 """Restore a pg_dump -Fc file into an (empty) app database in the shared container.
 
     bin/import-dump <database> <file.dump>

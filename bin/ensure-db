@@ -1,4 +1,4 @@
-#!/usr/bin/env python3.13
+#!/usr/bin/env python3
 """Make sure the shared PostgreSQL container and one app's database exist.
 
     bin/ensure-db <database> [--init-sql FILE]

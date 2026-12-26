@@ -1,6 +1,6 @@
 """Shared PostgreSQL helpers used by bin/ensure-db, bin/import-dump, bin/backup and bin/selftest.
 
-Requires Python 3.13 (the VM's Debian 13 python3; `brew install python@3.13` on a Mac).
+Requires Python 3.10 or newer.
 Standard library only. Every SQL statement that
 contains a password goes to psql on stdin, never on a command line, so passwords never show
 in process lists or shell history.
@@ -17,8 +17,8 @@ import sys
 import time
 from pathlib import Path
 
-if sys.version_info < (3, 13):
-    sys.exit(f"postgres-platform needs Python 3.13+, not {sys.version.split()[0]}: run python3.13")
+if sys.version_info < (3, 10):
+    sys.exit(f"postgres-platform needs Python 3.10+, found {sys.version.split()[0]}")
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTAINER = "shared-postgres"
